@@ -1,0 +1,62 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<title>Reporte - Reporte MIP (E-constraint: min #veh, distancia ≤ ε)</title>
+<style>
+body {font-family:Segoe UI, Arial, sans-serif;background:#f6f8fb;margin:0}
+.container{max-width:1200px;margin:0 auto;padding:20px}
+.card{background:#fff;margin:16px 0;padding:20px;border-radius:14px;box-shadow:0 4px 16px rgba(0,0,0,.06)}
+.badge-ok{color:#2ecc71;font-weight:bold} .badge-warn{color:#e74c3c;font-weight:bold}
+table{border-collapse:collapse;width:100%} th,td{padding:8px 10px;border-bottom:1px solid #eee;text-align:left}
+th{background:#fafafa}
+.code{font-family:ui-monospace,Consolas,monospace;color:#555}
+</style></head><body><div class="container">
+<div class="card"><h1 style="margin:0">Reporte MIP (E-constraint: min #veh, distancia ≤ ε)</h1>
+<p style="margin:.25rem 0">Generado: 20/11/2025 19:51</p>
+<p style="margin:.25rem 0"><strong>Método:</strong> E-constraint (AUGMECON) — min #veh con tope de distancia</p>
+<p style="margin:.25rem 0"><em>min #vehículos  s.a.  distancia ≤ ε  + término lexicográfico con slack_d/R_dist (sin normalizar f1 ni f2).</em></p>
+<p style="margin:.25rem 0"><em>Tiempos de calle ×1.40</em></p>
+
+<div class='card'><h2 style='margin-top:0'>Payoff</h2>
+<table>
+<tr><th>Óptimo</th><th>#veh</th><th>Dist (km)</th></tr>
+<tr><td>Min #veh (lex)</td><td>3</td><td>88.3</td></tr>
+<tr><td>Min distancia (lex)</td><td>4</td><td>77.5</td></tr>
+</table></div><div class='card'><h2 style='margin-top:0'>E-constraint</h2><p><strong>ε (tope distancia, km de la corrida puntual):</strong> 90.0</p><p><strong>Resultado puntual:</strong> #veh=3, distancia=88.3 km</p><p><strong>Runtime (corrida puntual ε=90.0 km):</strong> 52.19 s</p></div><div class='card'><h2 style='margin-top:0'>Frontera (ε sweep, AUGMECON)</h2><p>CSV: <span class='code'>resultados_santiago\mip\frontera_epsilon_2025-11-20_19-27-07.csv</span></p><p>PNG rápido: <span class='code'>resultados_santiago\mip\frontera_epsilon_2025-11-20_19-27-07.png</span></p><p><strong>Selección usada (min #veh):</strong> ε*=90.0 km, #veh=3, dist=88.3 km</p><div style='margin-top:12px'><img src='pareto_epsilon_2025-11-20_19-27-07.png' style='max-width:100%;border-radius:12px;box-shadow:0 3px 14px rgba(0,0,0,.08)' alt='Pareto ε (distancia vs vehículos)'></div></div>
+</div>
+<div class="card"><h2 style="margin-top:0">Resumen</h2>
+<p><strong>Trabajadores:</strong> 9 | <strong>Vehículos usados:</strong> 3</p>
+<p><strong>Distancia total recorrida:</strong> 88.3 km</p>
+<p><strong>Tiempo total (suma de rutas):</strong> 149.8 min</p>
+<p><strong>Tiempo máximo de ruta:</strong> 50.3 min (horizonte 60 min)</p>
+<p><strong>Rutas que exceden el horizonte:</strong> 0 de 3</p>
+<p><strong>Tiempo promedio por ruta:</strong> 49.9 min</p>
+<p><strong>Eficiencia global (ocupación de capacidad):</strong> 40.9%</p>
+</div>
+<div class='card'><h2 style='margin-top:0'>Resumen por vehículo (tabla rápida)</h2><table><tr><th>Vehículo</th><th>Tipo</th><th>Paradas hogar</th><th>Distancia (km)</th><th>Tiempo (min)</th><th>Estado horizonte</th></tr><tr><td>🚌 V233</td><td>Mediano</td><td>2</td><td>29.8</td><td>50.3</td><td>OK</td></tr><tr><td>🚌 V300</td><td>Mediano</td><td>4</td><td>29.4</td><td>50.3</td><td>OK</td></tr><tr><td>🚌 V448</td><td>Mediano</td><td>3</td><td>29.1</td><td>49.2</td><td>OK</td></tr></table></div>
+<div class="card"><h2 style="margin-top:0">Mapa</h2>
+<iframe src="mapa_2025-11-20_19-27-07.html" width="100%" height="520" frameborder="0"></iframe></div>
+<div class="card"><h2 style="margin-top:0">Detalle por vehículo</h2>
+
+<div class="card" style="border-left:6px solid #1f77b4">
+<h3 style="margin:0">🚌 V233 — Mediano (cap: 8)</h3>
+<p><strong>Hogares:</strong> 2 | <strong>Estaciones:</strong> CRISTOBAL COLON → PLAZA PUENTE ALTO</p>
+<p><strong>Tiempo total de ruta (calle):</strong> 50.3 min <span class='badge-ok'>OK 60 min</span> | <strong>Distancia:</strong> 29.8 km</p>
+<p><strong>Orden hogares:</strong></p><ul><li>Parada 1: Trabajador 4 (ID 4) — t(calle): <strong>0.0 min</strong> — Metro objetivo: CRISTOBAL COLON</li><li>Parada 2: Trabajador 9 (ID 9) — t(calle): <strong>2.4 min</strong> — Metro objetivo: PLAZA PUENTE ALTO</li></ul>
+<p><strong>Orden metros:</strong></p><ul><li>Metro 1: <strong>CRISTOBAL COLON</strong> — t(calle): <strong>13.4 min</strong></li><li>Metro 2: <strong>PLAZA PUENTE ALTO</strong> — t(calle): <strong>50.3 min</strong></li></ul>
+<iframe src="mapa_V233_2025-11-20_19-27-07.html" width="100%" height="360" frameborder="0"></iframe>
+</div>
+<div class="card" style="border-left:6px solid #aec7e8">
+<h3 style="margin:0">🚌 V300 — Mediano (cap: 8)</h3>
+<p><strong>Hogares:</strong> 4 | <strong>Estaciones:</strong> VICENTE VALDES → VICUÑA MACKENNA</p>
+<p><strong>Tiempo total de ruta (calle):</strong> 50.3 min <span class='badge-ok'>OK 60 min</span> | <strong>Distancia:</strong> 29.4 km</p>
+<p><strong>Orden hogares:</strong></p><ul><li>Parada 1: Trabajador 5 (ID 5) — t(calle): <strong>0.0 min</strong> — Metro objetivo: VICENTE VALDES</li><li>Parada 2: Trabajador 8 (ID 8) — t(calle): <strong>13.6 min</strong> — Metro objetivo: VICENTE VALDES</li><li>Parada 3: Trabajador 1 (ID 1) — t(calle): <strong>24.9 min</strong> — Metro objetivo: VICUÑA MACKENNA</li><li>Parada 4: Trabajador 3 (ID 3) — t(calle): <strong>40.6 min</strong> — Metro objetivo: VICUÑA MACKENNA</li></ul>
+<p><strong>Orden metros:</strong></p><ul><li>Metro 1: <strong>VICENTE VALDES</strong> — t(calle): <strong>48.5 min</strong></li><li>Metro 2: <strong>VICUÑA MACKENNA</strong> — t(calle): <strong>50.3 min</strong></li></ul>
+<iframe src="mapa_V300_2025-11-20_19-27-07.html" width="100%" height="360" frameborder="0"></iframe>
+</div>
+<div class="card" style="border-left:6px solid #ff7f0e">
+<h3 style="margin:0">🚌 V448 — Mediano (cap: 6)</h3>
+<p><strong>Hogares:</strong> 3 | <strong>Estaciones:</strong> VICUÑA MACKENNA → VICENTE VALDES → PLAZA PUENTE ALTO</p>
+<p><strong>Tiempo total de ruta (calle):</strong> 49.2 min <span class='badge-ok'>OK 60 min</span> | <strong>Distancia:</strong> 29.1 km</p>
+<p><strong>Orden hogares:</strong></p><ul><li>Parada 1: Trabajador 6 (ID 6) — t(calle): <strong>0.0 min</strong> — Metro objetivo: VICENTE VALDES</li><li>Parada 2: Trabajador 2 (ID 2) — t(calle): <strong>14.2 min</strong> — Metro objetivo: VICUÑA MACKENNA</li><li>Parada 3: Trabajador 7 (ID 7) — t(calle): <strong>23.9 min</strong> — Metro objetivo: PLAZA PUENTE ALTO</li></ul>
+<p><strong>Orden metros:</strong></p><ul><li>Metro 1: <strong>VICUÑA MACKENNA</strong> — t(calle): <strong>30.8 min</strong></li><li>Metro 2: <strong>VICENTE VALDES</strong> — t(calle): <strong>32.7 min</strong></li><li>Metro 3: <strong>PLAZA PUENTE ALTO</strong> — t(calle): <strong>49.2 min</strong></li></ul>
+<iframe src="mapa_V448_2025-11-20_19-27-07.html" width="100%" height="360" frameborder="0"></iframe>
+</div></div></body></html>
